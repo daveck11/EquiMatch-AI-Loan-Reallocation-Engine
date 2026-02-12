@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-02-01T13:38:35.797355",
+  "source_file": "Combined_UKFIN_Hackathon_Data.csv",
+  "risk_bands": {
+    "Strong": "700+",
+    "Stable": "500-699",
+    "Watch": "350-499",
+    "High": "<350"
+  }
+}
