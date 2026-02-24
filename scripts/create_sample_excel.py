@@ -16,7 +16,7 @@ sectors = {
 
 # Helper to generate random financial data
 def generate_company(sector, i):
-    company_id = f"GFA-{sector[:3].upper()}-{1000+i}"
+    company_id = f"EQM-{sector[:3].upper()}-{1000+i}"
     # Randomize financials to create variety of scores
     revenue = np.random.randint(1_000_000, 50_000_000)
     ebitda_margin = np.random.uniform(-0.10, 0.30) # Some negative
@@ -57,7 +57,7 @@ def generate_company(sector, i):
     }
 
 # Create Excel writer
-writer = pd.ExcelWriter("data/raw/gfa_sample.xlsx", engine='openpyxl')
+writer = pd.ExcelWriter("data/raw/equimatch_sample.xlsx", engine='openpyxl')
 
 all_companies = []
 
@@ -69,7 +69,7 @@ for sector, count in sectors.items():
     all_companies.extend(sector_data)
 
 writer.close()
-print("Generated data/raw/gfa_sample.xlsx with", len(all_companies), "companies.")
+print("Generated data/raw/equimatch_sample.xlsx with", len(all_companies), "companies.")
 
 # Generate Sample Portfolio
 portfolio_companies = np.random.choice(all_companies, size=int(len(all_companies)*0.4), replace=False)

@@ -1,6 +1,6 @@
 # EquiMatch
 
-**EquiMatch** (formerly Inclusive AI Loan Reallocation Engine) is a Multi-Agent System designed to optimize SME capital allocation.
+**EquiMatch** is a Multi-Agent System designed to optimize SME capital allocation.
 
 ## Features
 
